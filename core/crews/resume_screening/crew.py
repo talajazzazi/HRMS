@@ -28,7 +28,7 @@ class ResumeScreeningCrew:
             agents=self.agents,
             tasks=self.tasks,
             process=Process.sequential,
-            verbose=Ture,
+            verbose=True,
         )
 
 
